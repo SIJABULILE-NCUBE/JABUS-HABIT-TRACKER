@@ -1,0 +1,133 @@
+    <!--Daily Growth Dashboard
+ I wanted to track habits that are important
+to my daily life such as work, studying,
+wellness and family responsibilities. -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Habit Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+                                <!-- DASHOARD SUMMARY-->
+    <div class="container">
+
+        <h1>🌱 Daily Growth Dashboard</h1>
+
+        <p class="subtitle">Tracking my work, studies, wellness and family goals</p>
+                              <!-- CLOSE DASHBOARD SUMMARY-->
+
+ <!-- Progress-->
+
+        <div class="summary">
+
+            <h2>Today's Progress</h2>
+
+            <div class="progress-container">
+                <div id="progressBar"></div>
+            </div>
+
+            <h3 id="completionPercentage">0%</h3>
+
+            <p>
+                Total Habits:
+                <span id="totalHabits">0</span>
+            </p>
+
+            <p>
+                Completed Today:
+                <span id="doneHabits">0</span>
+            </p>
+
+        </div>
+
+                                    <!-- HABIT FORM-->
+
+        <div class="form-section">
+
+            <h2>Add New Habit</h2>
+
+            <form id="habitForm">
+
+                <label for="habitName">
+                    Habit Name
+                </label>
+
+                <input
+                    type="text"
+                    id="habitName"
+                    placeholder="Enter habit name"
+                >
+
+                <label for="targetDays">
+                    Target Days Per Week
+                </label>
+
+                <input
+                    type="number"
+                    id="targetDays"
+                    min="1"
+                    max="7"
+                >
+
+                <label for="category">
+                    Category
+                </label>
+
+                <select id="category">
+
+                    <option value="">
+                        Select Category
+                    </option>
+
+                    <option value="Work">
+                        Work
+                    </option>
+
+                    <option value="Studies">
+                        Studies
+                    </option>
+
+                    <option value="Wellness">
+                        Wellness
+                    </option>
+
+                    <option value="Family">
+                        Family
+                    </option>
+
+                </select>
+
+                <p id="errorMessage"></p>
+
+    <button type="submit">
+                    Add Habit
+     </button>
+
+        </form>
+
+        </div>
+
+<!-- Habit List -->
+
+        <div class="habit-section">
+
+            <h2>My Habits</h2>
+
+            <div id="habitList" class="habit-list">
+                          <!-- CLOSE HABITS-->
+<!-- I have created Habits on Javascript-->
+
+    </div>
+
+    </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
